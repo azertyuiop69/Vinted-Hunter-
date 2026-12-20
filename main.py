@@ -82,7 +82,7 @@ async def aide(interaction: discord.Interaction):
         color=discord.Color.blurple()
     )
 
-    await interaction.response.send_message(embed=embed, ephemeral=True)
+    
 
 
 if not TOKEN:
